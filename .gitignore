@@ -1,0 +1,19 @@
+# Mặc định bỏ qua toàn bộ thư mục ảnh gốc nặng ở thư mục root
+/*
+
+# Chỉ đưa mã nguồn website & ảnh WebP đã nén lên GitHub Pages
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!albums-config.json
+!update-gallery.bat
+!css/
+!js/
+!assets/
+!scripts/
+
+# Bỏ qua file tạm / cache build
+assets/gallery/.build-cache.json
+.DS_Store
+Thumbs.db

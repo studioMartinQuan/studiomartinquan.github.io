@@ -1,0 +1,158 @@
+{
+  "site": {
+    "name": "STUDIO MARTIN QUÂN",
+    "tagline": "Fashion · Nude · Body · Beauty",
+    "phoneDisplay": "098 668 9213",
+    "phoneRaw": "0986689213",
+    "zaloUrl": "https://zalo.me/0986689213",
+    "facebookUrl": "",
+    "instagramUrl": "",
+    "address": "Chung cư Flora Mizuki, Tháp MP1, Đường số 1, Xã Bình Hưng, Huyện Bình Chánh, TP.HCM"
+  },
+  "hero": {
+    "intervalMs": 5500,
+    "videoFile": "",
+    "slides": [
+      {
+        "albumFolder": "BODY ART STUDIO 2",
+        "imageIndex": 0,
+        "position": "center 10%"
+      },
+      {
+        "albumFolder": "Spa 3some",
+        "imageIndex": 2,
+        "position": "center 20%"
+      },
+      {
+        "albumFolder": "HO BOI BODY 1",
+        "imageIndex": 0,
+        "position": "center 18%"
+      },
+      {
+        "albumFolder": "BODY ART STUDIO 1",
+        "imageIndex": 0,
+        "position": "center 18%"
+      },
+      {
+        "albumFolder": "GYM",
+        "imageIndex": 0,
+        "position": "center 18%"
+      },
+      {
+        "albumFolder": "Spa 3some",
+        "imageIndex": 3,
+        "position": "center 20%"
+      }
+    ]
+  },
+  "albums": {
+    "BODY ART STUDIO 1": {
+      "title": "Body Art Studio I",
+      "category": "Studio",
+      "tag": "Body Art",
+      "order": 1
+    },
+    "HO BOI BODY 1": {
+      "title": "Hồ Bơi Body I",
+      "category": "Outdoor",
+      "tag": "Pool & Body",
+      "order": 2
+    },
+    "Ho BOI BODY 2": {
+      "title": "Hồ Bơi Body II",
+      "category": "Outdoor",
+      "tag": "Pool & Body",
+      "order": 3
+    },
+    "Spa 3some": {
+      "title": "Spa Concept",
+      "category": "Studio",
+      "tag": "Art & Beauty",
+      "order": 4
+    },
+    "Adias": {
+      "title": "Adias Editorial",
+      "category": "Studio",
+      "tag": "Fashion & Sport",
+      "order": 5
+    },
+    "GYM": {
+      "title": "Gym & Physique",
+      "category": "Studio",
+      "tag": "Fitness & Body",
+      "order": 6
+    },
+    "BODY ART STUDIO 2": {
+      "title": "Body Art Studio II",
+      "category": "Studio",
+      "tag": "Body Art",
+      "order": 7
+    },
+    "Alex": {
+      "title": "Alex Portrait",
+      "category": "Studio",
+      "tag": "Beauty & Portrait",
+      "order": 8
+    },
+    "BOT": {
+      "title": "BOT Editorial",
+      "category": "Studio",
+      "tag": "Fashion",
+      "order": 9
+    },
+    "ROOM HOTEL": {
+      "title": "Room Hotel",
+      "category": "Studio",
+      "tag": "Lifestyle & Body",
+      "order": 10
+    },
+    "OutDoor": {
+      "title": "Outdoor Concept",
+      "category": "Outdoor",
+      "tag": "Outdoor Editorial",
+      "order": 11
+    },
+    "XUAN TET": {
+      "title": "Xuân Tết",
+      "category": "Outdoor",
+      "tag": "Traditional & Fashion",
+      "order": 12
+    },
+    "Dj-Tei": {
+      "title": "DJ Tei",
+      "category": "Studio",
+      "tag": "Fashion & Portrait",
+      "order": 13
+    },
+    "Eric": {
+      "title": "Eric Editorial",
+      "category": "Studio",
+      "tag": "Body & Portrait",
+      "order": 14
+    },
+    "LONG NGUYEN": {
+      "title": "Long Nguyễn",
+      "category": "Studio",
+      "tag": "Body & Portrait",
+      "order": 15
+    },
+    "TommyNguyen": {
+      "title": "Tommy Nguyễn",
+      "category": "Studio",
+      "tag": "Body & Portrait",
+      "order": 16
+    },
+    "VQA": {
+      "title": "VQA Concept",
+      "category": "Studio",
+      "tag": "Body Art",
+      "order": 17
+    },
+    "TONGHOP": {
+      "title": "Tổng Hợp Tuyển Chọn",
+      "category": "Studio",
+      "tag": "Best Of Studio",
+      "order": 18
+    }
+  }
+}

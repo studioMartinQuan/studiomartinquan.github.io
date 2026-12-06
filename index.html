@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STUDIO MARTIN QUÂN — Fashion · Nude · Body · Beauty Photography</title>
+  <meta
+    name="description"
+    content="Studio Martin Quân — Nhiếp ảnh Fashion, Nude, Body & Beauty chuyên nghiệp tại TP.HCM. Gói chụp nam VIP tích hợp hậu kỳ 3D + AI, trọn gói Makeup & Hair, phụ kiện và trang phục."
+  />
+  <meta property="og:title" content="STUDIO MARTIN QUÂN — Photography Portfolio" />
+  <meta
+    property="og:description"
+    content="Fashion · Nude · Body · Beauty Photography tại TP.HCM. Hotline / Zalo: 098 668 9213."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0a0b" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Studio Martin Quân - Trang chủ">
+        <span class="brand-main">MARTIN QUÂN</span>
+        <span class="brand-sub">STUDIO</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#albums">Concept</a>
+        <a href="#portfolio">Bộ Sưu Tập</a>
+        <a href="#pricing">Bảng Giá</a>
+        <a href="#contact">Liên Hệ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Chuyển chế độ Sáng / Tối"
+          title="Chuyển nền Tối / Sáng"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a
+          href="https://zalo.me/0986689213"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gold btn-sm nav-cta"
+        >
+          Đặt Lịch
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn nav-burger"
+          id="menuToggle"
+          aria-label="Mở menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="mobile-menu-inner">
+        <a href="#albums" class="mobile-link">Concept</a>
+        <a href="#portfolio" class="mobile-link">Bộ Sưu Tập</a>
+        <a href="#pricing" class="mobile-link">Bảng Giá</a>
+        <a href="#contact" class="mobile-link">Liên Hệ</a>
+        <div class="mobile-menu-footer">
+          <a href="https://zalo.me/0986689213" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-full">
+            Đặt Lịch Qua Zalo · 098 668 9213
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-slides" id="heroSlides" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            TP. HỒ CHÍ MINH &nbsp;·&nbsp; FASHION · NUDE · BODY · BEAUTY
+          </p>
+          <h1 class="hero-title">
+            Studio<br />
+            <em>Martin Quân</em>
+          </h1>
+          <p class="hero-desc">
+            Nghệ thuật nhiếp ảnh hình thể, thời trang và chân dung cao cấp.
+            Gói chụp nam VIP tích hợp xử lý <strong>3D + AI</strong>, trọn gói
+            Makeup &amp; Hair, phụ kiện và trang phục chuyên biệt.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-gold">Khám Phá Bộ Sưu Tập</a>
+            <a href="#pricing" class="btn btn-outline">Xem Bảng Báo Giá</a>
+          </div>
+        </div>
+
+        <div class="hero-bottom-bar reveal">
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value" id="statAlbums">—</span>
+              <span class="metric-label">Concept Portfolio</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value" id="statPhotos">—</span>
+              <span class="metric-label">Tác Phẩm Tuyển Chọn</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">3D + AI</span>
+              <span class="metric-label">Chỉnh 2 Ảnh Tại Chỗ · Giao 7 Ngày</span>
+            </div>
+          </div>
+
+          <div class="hero-controls hidden" id="heroControls" aria-label="Điều khiển ảnh nền banner">
+            <div class="hero-slide-meta">
+              <span class="hero-slide-index" id="heroSlideIndex">01 / 06</span>
+              <span class="hero-slide-title" id="heroSlideTitle">Body Art Studio II</span>
+            </div>
+            <div class="hero-progress-track">
+              <div class="hero-progress-bar" id="heroProgressBar"></div>
+            </div>
+            <div class="hero-slide-nav">
+              <div class="hero-dots" id="heroDots"></div>
+              <div class="hero-arrows">
+                <button type="button" class="hero-arrow-btn" id="heroPrev" aria-label="Ảnh banner trước">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M15 18l-6-6 6-6"></path>
+                  </svg>
+                </button>
+                <button type="button" class="hero-arrow-btn" id="heroNext" aria-label="Ảnh banner tiếp theo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M9 18l6-6-6-6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Concept Albums -->
+    <section class="section albums-section" id="albums">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>SELECTED CONCEPTS</p>
+            <h2 class="section-title">Các Album <em>Nổi Bật</em></h2>
+          </div>
+          <p class="section-lead">
+            Chọn nhanh một bộ ảnh theo concept để xem trọn bộ tác phẩm ở độ phân giải cao.
+          </p>
+        </div>
+
+        <div class="albums-grid" id="albumsGrid" aria-live="polite">
+          <!-- Populated dynamically from js/gallery-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Portfolio Gallery -->
+    <section class="section portfolio-section" id="portfolio">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>PORTFOLIO ARCHIVE</p>
+            <h2 class="section-title">Bộ Sưu Tập <em>Hình Ảnh</em></h2>
+          </div>
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Lọc theo thể loại">
+            <button type="button" class="cat-tab active" data-category="all" role="tab" aria-selected="true">Tất Cả</button>
+            <button type="button" class="cat-tab" data-category="Studio" role="tab" aria-selected="false">Studio</button>
+            <button type="button" class="cat-tab" data-category="Outdoor" role="tab" aria-selected="false">Outdoor</button>
+          </div>
+        </div>
+
+        <div class="album-pills" id="albumPills" aria-label="Lọc theo từng album">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="gallery-meta-bar">
+          <p class="gallery-count" id="galleryCount">Đang tải bộ sưu tập...</p>
+          <button type="button" class="text-btn hidden" id="resetFilterBtn">Xem tất cả ảnh</button>
+        </div>
+
+        <div class="masonry-grid" id="galleryGrid">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="load-more-wrap hidden" id="loadMoreWrap">
+          <button type="button" class="btn btn-outline" id="loadMoreBtn">
+            Xem Thêm Tác Phẩm
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-head section-head-center reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span>BẢNG BÁO GIÁ CHÍNH THỨC<span class="eyebrow-line"></span></p>
+          <h2 class="section-title">Gói Chụp Nam VIP <em>[3D + AI]</em></h2>
+          <p class="section-lead">
+            Chuyên dòng ảnh <strong>Fashion · Nude · Body · Beauty</strong> — chăm chút từ ánh sáng, tạo dáng đến hậu kỳ cao cấp.
+          </p>
+        </div>
+
+        <!-- Included Highlights -->
+        <div class="included-strip reveal">
+          <div class="included-item">
+            <span class="included-icon">✦</span>
+            <span>Makeup &amp; Hair trọn gói</span>
+          </div>
+          <div class="included-item">
+            <span class="included-icon">✦</span>
+            <span>Phụ kiện chụp sexy</span>
+          </div>
+          <div class="included-item">
+            <span class="included-icon">✦</span>
+            <span>Quần áo Gym &amp; Underwear</span>
+          </div>
+          <div class="included-item">
+            <span class="included-icon">✦</span>
+            <span>Hậu kỳ công nghệ 3D + AI</span>
+          </div>
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <div class="price-card-top">
+              <span class="price-badge">INDOOR · STUDIO</span>
+              <h3 class="price-name">Gói Studio</h3>
+              <p class="price-subtitle">Kiểm soát ánh sáng nghệ thuật chuyên sâu tại Studio Martin Quân</p>
+            </div>
+
+            <div class="price-amount-wrap">
+              <span class="price-amount">2.500.000<small>₫</small></span>
+              <span class="price-unit">/ buổi chụp</span>
+            </div>
+
+            <ul class="price-features">
+              <li><strong>08 ảnh</strong> chỉnh sửa hoàn thiện (3D + AI)</li>
+              <li><strong>02 concept</strong> chụp tại Studio</li>
+              <li>Bao gồm Makeup &amp; làm tóc chuyên nghiệp</li>
+              <li>Hỗ trợ phụ kiện sexy, quần áo gym &amp; underwear</li>
+              <li>Chỉnh trước <strong>02 tấm tại chỗ</strong>, giao đủ trong 7 ngày</li>
+            </ul>
+
+            <button
+              type="button"
+              class="btn btn-outline btn-full select-package-btn"
+              data-package="Gói Studio — 2.500.000₫ (8 ảnh · 2 concept)"
+            >
+              Đặt Lịch Gói Studio
+            </button>
+          </article>
+
+          <article class="price-card price-card-featured reveal">
+            <div class="price-card-top">
+              <span class="price-badge price-badge-gold">VIP · PHỔ BIẾN NHẤT</span>
+              <h3 class="price-name">Gói Outdoor</h3>
+              <p class="price-subtitle">Không gian ngoại cảnh, hồ bơi &amp; ánh sáng tự nhiên đẳng cấp</p>
+            </div>
+
+            <div class="price-amount-wrap">
+              <span class="price-amount">3.000.000<small>₫</small></span>
+              <span class="price-unit">/ buổi chụp</span>
+            </div>
+
+            <ul class="price-features">
+              <li><strong>12 ảnh</strong> chỉnh sửa hoàn thiện (3D + AI)</li>
+              <li><strong>03 concept</strong> chụp Outdoor đa dạng</li>
+              <li>Bao gồm Makeup &amp; làm tóc chuyên nghiệp</li>
+              <li>Hỗ trợ phụ kiện sexy, quần áo gym &amp; underwear</li>
+              <li>Chỉnh trước <strong>02 tấm tại chỗ</strong>, giao đủ trong 7 ngày</li>
+            </ul>
+
+            <button
+              type="button"
+              class="btn btn-gold btn-full select-package-btn"
+              data-package="Gói Outdoor — 3.000.000₫ (12 ảnh · 3 concept)"
+            >
+              Đặt Lịch Gói Outdoor
+            </button>
+          </article>
+        </div>
+
+        <!-- Studio Policies / Notes -->
+        <div class="policy-card reveal">
+          <div class="policy-col">
+            <h3 class="policy-title">Lưu Ý &amp; Quy Định Buổi Chụp</h3>
+            <ul class="policy-list">
+              <li>Thanh toán đủ 100% chi phí trong buổi chụp.</li>
+              <li>Chỉnh trước <strong>2 tấm ngay tại chỗ</strong> để khách duyệt phong cách.</li>
+              <li>Giao toàn bộ hình chỉnh sửa còn lại trong vòng <strong>7 ngày</strong>.</li>
+              <li><strong>Không giao hình gốc</strong> (file RAW / chưa chỉnh sửa).</li>
+              <li>Studio lưu giữ dữ liệu hình ảnh trong vòng <strong>2 tháng</strong>.</li>
+            </ul>
+          </div>
+          <div class="policy-divider"></div>
+          <div class="policy-col">
+            <h3 class="policy-title">Chính Sách Chỉnh Sửa Qua Zalo</h3>
+            <p class="policy-text">
+              Trong quá trình chỉnh hình và gửi trả khách qua Zalo, nếu có tấm nào chưa vừa ý,
+              quý khách vui lòng báo sửa <strong>ngay lúc đó</strong> để Studio xử lý liền tay.
+            </p>
+            <p class="policy-text policy-note">
+              Vui lòng không để 2–3 ngày sau mới yêu cầu chỉnh sửa lại. Studio không chịu trách nhiệm
+              chỉnh sửa lại đối với hình ảnh đã bàn giao hoàn chỉnh cho khách.
+            </p>
+            <p class="policy-signoff">— Hân hạnh phục vụ quý khách —</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Quick Booking -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span>LIÊN HỆ &amp; ĐẶT LỊCH</p>
+            <h2 class="section-title">Book Lịch Chụp <em>Cùng Martin Quân</em></h2>
+            <p class="section-lead">
+              Liên hệ trực tiếp qua Zalo hoặc Hotline để được tư vấn concept, chọn lịch chụp và chuẩn bị trang phục phù hợp nhất.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="contact-label">Hotline / Zalo</span>
+                <div class="contact-val-group">
+                  <a href="tel:+84986689213" class="contact-value" id="contactPhone">098 668 9213</a>
+                  <button type="button" class="copy-btn" id="copyPhoneBtn" data-copy="0986689213">Sao chép</button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-label">Địa chỉ Studio</span>
+                <p class="contact-value contact-address" id="contactAddress">
+                  Chung cư Flora Mizuki, Tháp MP1, Đường số 1, Xã Bình Hưng, Huyện Bình Chánh, TP.HCM
+                </p>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Chung+cu+Flora+Mizuki+Thap+MP1+Duong+so+1+Binh+Hung+Binh+Chanh"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="map-link"
+                >
+                  Xem chỉ đường trên Google Maps →
+                </a>
+              </div>
+
+              <div class="contact-row" id="socialRow">
+                <span class="contact-label">Kết nối trực tiếp</span>
+                <div class="social-links" id="socialLinks">
+                  <a href="https://zalo.me/0986689213" target="_blank" rel="noopener noreferrer" class="social-pill">
+                    Zalo Official
+                  </a>
+                  <a href="tel:+84986689213" class="social-pill">
+                    Gọi Ngay
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Booking Composer -->
+          <div class="booking-card reveal">
+            <h3 class="booking-title">Tạo Tin Nhắn Đặt Lịch Nhanh</h3>
+            <p class="booking-sub">
+              Chọn gói chụp &amp; concept bạn quan tâm — hệ thống sẽ tự soạn nội dung và mở Zalo của Studio.
+            </p>
+
+            <form id="bookingForm" class="booking-form">
+              <div class="form-group">
+                <label for="bookingName">Tên của bạn</label>
+                <input type="text" id="bookingName" placeholder="Ví dụ: Minh Khoa" autocomplete="name" />
+              </div>
+
+              <div class="form-group">
+                <label for="bookingPackage">Chọn gói chụp</label>
+                <select id="bookingPackage">
+                  <option value="Gói Studio — 2.500.000₫ (8 ảnh · 2 concept)">Gói Studio — 2.500.000₫ (8 ảnh · 2 concept)</option>
+                  <option value="Gói Outdoor — 3.000.000₫ (12 ảnh · 3 concept)" selected>Gói Outdoor — 3.000.000₫ (12 ảnh · 3 concept)</option>
+                  <option value="Cần tư vấn thêm gói chụp phù hợp">Cần tư vấn thêm gói chụp phù hợp</option>
+                </select>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="bookingConcept">Concept yêu thích</label>
+                  <select id="bookingConcept">
+                    <option value="Chưa chọn, nhờ Studio tư vấn">Nhờ Studio tư vấn</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="bookingDate">Ngày dự kiến</label>
+                  <input type="date" id="bookingDate" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingNote">Ghi chú thêm (không bắt buộc)</label>
+                <textarea id="bookingNote" rows="2" placeholder="Mong muốn về tone màu, trang phục, khung giờ..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-full">
+                Sao Chép Nội Dung &amp; Mở Zalo Đặt Lịch
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-main">STUDIO MARTIN QUÂN</span>
+        <span class="footer-tagline">Fashion · Nude · Body · Beauty — TP. Hồ Chí Minh</span>
+      </div>
+      <p class="footer-copy">
+        © <span id="currentYear">2026</span> Studio Martin Quân. Hân hạnh phục vụ quý khách.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Xem ảnh phóng to">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+
+    <div class="lightbox-topbar">
+      <div class="lightbox-info">
+        <span class="lightbox-album" id="lightboxAlbum"></span>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lb-btn" id="lightboxZoom" aria-label="Phóng to / Thu nhỏ" title="Phóng to (Z)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
+          </svg>
+        </button>
+        <button type="button" class="lb-btn" id="lightboxClose" aria-label="Đóng" title="Đóng (Esc)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <button type="button" class="lb-nav lb-prev" id="lightboxPrev" aria-label="Ảnh trước">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M15 18l-6-6 6-6"></path>
+      </svg>
+    </button>
+
+    <div class="lightbox-stage" id="lightboxStage">
+      <div class="lightbox-spinner" id="lightboxSpinner" aria-hidden="true"></div>
+      <img id="lightboxImg" src="" alt="" />
+      <video id="lightboxVideo" class="hidden" controls playsinline preload="metadata"></video>
+    </div>
+
+    <button type="button" class="lb-nav lb-next" id="lightboxNext" aria-label="Ảnh tiếp theo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M9 18l6-6-6-6"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Floating Quick Actions -->
+  <div class="floating-dock">
+    <button type="button" class="float-btn float-top" id="backToTop" aria-label="Lên đầu trang" title="Lên đầu trang">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M18 15l-6-6-6 6"></path>
+      </svg>
+    </button>
+    <a
+      href="https://zalo.me/0986689213"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-zalo"
+      aria-label="Nhắn tin Zalo Studio Martin Quân"
+    >
+      <span class="zalo-dot"></span>
+      <span>Zalo Đặt Lịch</span>
+    </a>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/gallery-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
