@@ -8,6 +8,7 @@
 !index.html
 !albums-config.json
 !update-gallery.bat
+!push-to-github.bat
 !css/
 !js/
 !assets/
